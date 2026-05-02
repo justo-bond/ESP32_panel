@@ -1,0 +1,36 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "board/board.c"
+        "state/state.c"
+        "wifi/wifi_manager.c"
+        "mqtt/mqtt_manager.c"
+        "ui/ui.c"
+        "ui/widgets/card.c"
+        "ui/popups/popup_manager.c"
+        "ui/popups/popup_rgb.c"
+        "ui/popups/popup_white.c"
+        "ui/popups/popup_temp.c"
+        "ui/screens/screen_living.c"
+        "ui/screens/screen_spa.c"
+        "ui/screens/screen_wc.c"
+        "ui/screens/screen_common.c"
+    INCLUDE_DIRS
+        "."
+        "board"
+        "state"
+        "wifi"
+        "mqtt"
+        "ui"
+        "ui/widgets"
+        "ui/popups"
+        "ui/screens"
+    REQUIRES
+        esp_lcd
+        esp_wifi
+        mqtt
+        nvs_flash
+        esp_event
+        driver
+        freertos
+)
